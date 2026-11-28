@@ -1,4 +1,4 @@
-- **Registro e Busca de Veículos — Oficina Mecânica
+- **Registro e Busca de Veículos — Oficina Mecânica**
 
 CLI em Python (biblioteca padrão, terminal) para cadastro e consulta de veículos em memória utilizando `list` e `dict`, laços `for`/`while True`, condicionais e normalização de strings (`strip`/`lower`).
 
