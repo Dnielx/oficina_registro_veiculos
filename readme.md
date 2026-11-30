@@ -1,31 +1,46 @@
-## Registro e Busca de Veículos — Oficina Mecânica
+<div align="center">
+
+# 🚗 Registro Geral de Veículos da Oficina (`CLI`)
+
+**CLI em Python (biblioteca padrão, terminal) para cadastro e consulta de veículos em memória utilizando `list` e `dict`, laços `for`/`while True`, condicionais e normalização de strings (`strip`/`lower`).**
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/Interface-CLI-2EA44F?style=for-the-badge&logo=gnubash&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-007EC6?style=for-the-badge)
+
+</div>
+
+---
+
+## 📌 Sobre o Projeto
 
 CLI em Python (biblioteca padrão, terminal) para cadastro e consulta de veículos em memória utilizando `list` e `dict`, laços `for`/`while True`, condicionais e normalização de strings (`strip`/`lower`).
 
-## Funcionalidades
+---
 
-- **Cadastro em lote:** Registra marca, modelo, ano, dono e código do cliente.
-- **Busca interativa:** Consulta veículos cadastrados por código do cliente, dono, modelo ou ano.
-- **Normalização de dados:** Padroniza entradas textuais em letras minúsculas e remove espaços extras.
+## ⚙️ Funcionalidades
 
-## Como executar
+| Recurso | Descrição |
+| :--- | :--- |
+| **📥 Cadastro de Veículos** | Registra novos veículos em `dict` e armazena em `list` no terminal usando apenas a biblioteca padrão do Python. |
+| **📋 Consulta e Listagem** | Percorre os registros com laço `for` para exibir ou consultar veículos em memória. |
+| **✏️ Atualização de Registros** | Localiza o registro correspondente e atualiza os campos desejados via `dict`. |
+| **🗑️ Remoção de Registros** | Remove entradas de veículos da `list` quando necessário. |
+| **🔄 Menu Contínuo** | Mantém o loop `while True` ativo no terminal até a opção de saída ser escolhida. |
 
-1. Certifique-se de ter o **Python 3** instalado.
-2. Baixe ou clone este repositório.
-3. No terminal, navegue até a pasta do projeto e execute:
+---
 
-```bash
-python nome_do_arquivo.py
-```
+## 🧠 Conceitos Praticados
 
-## Tecnologias e recursos utilizados
+- **📦 Estruturas `list` e `dict`:** armazenamento dos veículos em memória combinando listas para a coleção e dicionários para os atributos de cada veículo.
+- **🧩 Biblioteca Padrão e Funções (`def`):** uso exclusivo de recursos nativos do Python no terminal, organizados em funções modulares.
+- **🔄 Laços `for`/`while True` e Condicionais:** iteração sobre dados com `for`, loops contínuos com `while True` e decisões com `if`/`elif`/`else`.
+- **🧹 Normalização de Strings (`strip`/`lower`):** padronização de entradas de texto com `.strip()` e `.lower()` para evitar falhas por espaços extras ou diferença de caixa.
 
-- **Linguagem:** Python 3 (apenas biblioteca padrão, sem dependências externas)
-- **Estruturas de dados:** `list` e `dict`
-- **Controle de fluxo:** `for`, `while True`, `if/else`, `continue`, `break` e `for...else`
-- **Manipulação e tipagem:** `input()`, `print()`, `range()`, `int()`, `str()`, `.strip()` e `.lower()`
+---
 
-## Observações
+## 🚀 Como Executar
 
-- Os registros são mantidos apenas em memória durante a execução do script.
-- A busca retorna a primeira ocorrência correspondente encontrada na lista.
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/Dnielx/oficina_registro_veiculos.git](https://github.com/Dnielx/oficina_registro_veiculos.git)
